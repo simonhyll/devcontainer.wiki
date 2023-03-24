@@ -14,7 +14,7 @@ I haven't tested the exact amount of RAM that's the actual minimum, you may get 
 
 Disk I/O is terrible unless you first move your project into the WSL filesystem. So not just opening the folder in WSL, but actually moving it to e.g. `~/projects/my-app`.
 
-### Alternatively, clone into a volume
+### Alternative to WSL, clone into a volume
 
 If you clone your repository into a volume using `>Dev Containers: Clone Repository into Container Volume` you can avoid having to install WSL. In my experience, WSL is more performant and easier to use, not to mention that in order for your volume to persist between builds you'll need to use a named volume instead. It's an option, but not one that I'm looking too deep into because I so strongly support using WSL instead.
 
